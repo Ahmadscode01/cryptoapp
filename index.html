@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crypto App</title>
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Human-Centered Header -->
+    <header class="human-header">
+        <div class="container">
+            <div class="human-logo">
+                <div class="human-logo-circle"></div>
+                <div class="human-logo-text">
+                    <h1>Crypto Markets</h1>
+                    <p>Crypto tracking with compassion</p>
+                </div>
+            </div>
+            
+            <p class="human-tagline">
+                We believe finance should serve people, not the other way around. 
+                Track cryptocurrency markets through a lens of human values, community, 
+                and sustainable growth.
+            </p>
+            
+            <div class="human-search-container">
+                <i class="fas fa-search human-search-icon"></i>
+                <input type="text" class="human-search" id="searchInput" placeholder="Search for a cryptocurrency by name or symbol...">
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container">
+        <!-- Human Feeling Stats -->
+        <section id="feelingStats" class="feeling-stats">
+            <!-- Stats will be populated by JavaScript -->
+        </section>
+
+        <!-- Human Message -->
+        <!-- <div class="human-message">
+            <h3>Remember the human behind the numbers</h3>
+            <p>
+                Markets represent communities of people making decisions about their future. 
+                Behind every price movement are real people with hopes, fears, and dreams. 
+                Invest mindfully.
+            </p>
+        </div> -->
+
+        <!-- Human Controls -->
+        <div class="human-controls">
+            <button class="human-btn primary" id="refreshBtn">
+                <i class="fas fa-heartbeat"></i> Refresh with Care
+            </button>
+            <button class="human-btn secondary" id="sortByName">
+                <i class="fas fa-sort-alpha-down"></i> Sort by Name
+            </button>
+            <button class="human-btn secondary" id="sortByChange">
+                <i class="fas fa-chart-line"></i> Sort by Movement
+            </button>
+            <button class="human-btn secondary" id="showPositive">
+                <i class="fas fa-smile"></i> Show Positive Movers
+            </button>
+        </div>
+
+        <!-- Loading State -->
+        <div id="loadingState" class="human-loading">
+            <div class="human-loader"></div>
+            <h3>Connecting with markets...</h3>
+            <p>Fetching the latest data with care and attention</p>
+        </div>
+
+        <!-- Crypto Cards Container -->
+        <div id="cryptoContainer" class="row" style="display: none;">
+            <!-- Crypto cards will be populated by JavaScript -->
+        </div>
+
+        <!-- Human Message 2 -->
+        <div class="human-message mt-5">
+            <h3>Data updated with mindfulness</h3>
+            <p id="lastUpdated">
+                Last updated: Just now
+            </p>
+        </div>
+    </main>
+
+    <!-- Human Footer -->
+    <footer class="human-footer">
+        <div class="container">
+            <div class="row">
+              
+                <div class="col-md-4">
+                    <h4>Our Values</h4>
+                    <ul class="list-unstyled">
+                        <li><i class="fas fa-heart me-2"></i> Compassion in finance</li>
+                        <li><i class="fas fa-handshake me-2"></i> Community first</li>
+                        <li><i class="fas fa-leaf me-2"></i> Sustainable growth</li>
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <h4>Data Source</h4>
+                    <p>Market data provided by <a href="https://www.coingecko.com/" target="_blank">CoinGecko API</a></p>
+                    <p class="small">This tool is for educational purposes. Always do your own research.</p>
+                </div>
+            </div>
+            
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="main.js"></script>
+  
+</body>
+</html>
